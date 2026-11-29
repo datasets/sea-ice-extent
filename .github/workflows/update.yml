@@ -1,0 +1,37 @@
+# Fetches the NSIDC Sea Ice Index (G02135, Version 4) CSV files and rebuilds data/*.csv.
+# NSIDC adds a day to the daily files every day; this runs weekly (Mondays, UTC)
+# and commits only when the data changed. The build fails, and nothing is
+# committed, if the annual extremes stop matching NSIDC's own table.
+name: update
+on:
+  schedule:
+    - cron: "17 7 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch NSIDC files
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "NSIDC data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Update sea ice data from NSIDC (to $(tail -n 1 data/daily-extent.csv | cut -d, -f1))"
+          git push

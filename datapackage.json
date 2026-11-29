@@ -1,0 +1,111 @@
+{
+  "name": "sea-ice-extent",
+  "title": "Arctic and Antarctic Sea Ice Extent, Daily, Monthly and Annual Minimum and Maximum (NSIDC Sea Ice Index), 1978-2026",
+  "description": "Sea ice extent for the Northern Hemisphere (Arctic) and Southern Hemisphere (Antarctic) from the NSIDC Sea Ice Index, Version 4 (G02135): daily extent from 26 October 1978, monthly mean extent and area from November 1978, and each year's minimum and maximum of the 5-day trailing mean of daily extent, with dates and ranks, from 1979. Extent is the total area of ocean with at least 15% ice concentration, in million square kilometres, from passive microwave satellites (SMMR, SSM/I, SSMIS to 2024; AMSR2 from 1 January 2025). Source: National Snow and Ice Data Center (NSIDC), distributed for NOAA. Updated weekly.",
+  "status": "monitored",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Open with attribution. NSIDC names no licence; its metadata record says: \"These data are freely, openly, and fully available to use without restrictions, provided that you cite the data according to the recommended citation\". DataHub labels this CC BY 4.0, the open licence closest to those terms; NSIDC's own terms apply. Cite: Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K. & Stafford, T. (2025). Sea Ice Index (G02135, Version 4). Boulder, Colorado USA. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50",
+      "path": "https://nsidc.org/about/data-use-and-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Snow and Ice Data Center (NSIDC), Sea Ice Index, Version 4 (G02135), DOI 10.7265/a98x-0f50",
+      "path": "https://nsidc.org/data/g02135/versions/4"
+    },
+    {
+      "title": "NSIDC Sea Ice Index data files (HTTPS folder: daily and monthly CSVs, minimum/maximum rankings workbook)",
+      "path": "https://noaadata.apps.nsidc.org/NOAA/G02135/"
+    }
+  ],
+  "upkeep": { "mode": "living", "refresh": "weekly", "workflow": ".github/workflows/update.yml" },
+  "resources": [
+    {
+      "path": "data/annual-extremes.csv",
+      "name": "annual-extremes",
+      "title": "Annual minimum and maximum sea ice extent (5-day trailing mean), by hemisphere",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Calendar year, 1979 to the current year." },
+          { "name": "hemisphere", "type": "string", "constraints": { "enum": ["north", "south"] }, "description": "north: Northern Hemisphere (Arctic); south: Southern Hemisphere (Antarctic)." },
+          { "name": "year_complete", "type": "boolean", "description": "true if the daily data cover the whole calendar year. For the current year (false) a minimum or maximum is given only once the data run at least 30 days past the latest date in the year that extreme has fallen on in any complete year; otherwise it is empty." },
+          { "name": "min_extent_mkm2", "type": "number", "description": "Lowest 5-day trailing mean of daily extent in the calendar year, million km², 3 decimals. Each day's extent is averaged with the extents of the four calendar days before it that have data." },
+          { "name": "min_date", "type": "date", "description": "Last day of the 5-day window with the lowest mean (the date NSIDC gives for the minimum)." },
+          { "name": "min_rank", "type": "integer", "description": "Rank of min_extent_mkm2 among all years in this file for the hemisphere, 1 = lowest. Tied values share a rank. Calculated for this dataset; ranks change as years are added. NSIDC treats extents within 0.04 million km² as statistically tied." },
+          { "name": "max_extent_mkm2", "type": "number", "description": "Highest 5-day trailing mean of daily extent in the calendar year, million km², 3 decimals." },
+          { "name": "max_date", "type": "date", "description": "Last day of the 5-day window with the highest mean." },
+          { "name": "max_rank", "type": "integer", "description": "Rank of max_extent_mkm2 among all years in this file for the hemisphere, 1 = lowest. Tied values share a rank. Calculated for this dataset." }
+        ],
+        "primaryKey": ["year", "hemisphere"]
+      }
+    },
+    {
+      "path": "data/monthly.csv",
+      "name": "monthly",
+      "title": "Monthly mean sea ice extent and area, by hemisphere",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Year." },
+          { "name": "month", "type": "integer", "description": "Month, 1-12. November 1978 to the last complete month." },
+          { "name": "hemisphere", "type": "string", "constraints": { "enum": ["north", "south"] }, "description": "north: Northern Hemisphere (Arctic); south: Southern Hemisphere (Antarctic)." },
+          { "name": "extent_mkm2", "type": "number", "description": "Monthly mean sea ice extent, million km², 2 decimals, as published by NSIDC: the mean of the month's daily extents (area of grid cells with at least 15% ice concentration; in the Arctic the unobserved pole hole counts as ice). Empty where NSIDC publishes -9999." },
+          { "name": "area_mkm2", "type": "number", "description": "Monthly mean sea ice area, million km², 2 decimals, as published by NSIDC: cell area times ice concentration, for cells with at least 15%. Arctic area excludes the pole hole, whose size changed in August 1987 and January 2008, so Arctic area has steps at those dates (see README). Empty where NSIDC publishes -9999." },
+          { "name": "source_product", "type": "string", "description": "NSIDC input product: NSIDC-0051 (Nimbus-7 SMMR and DMSP SSM/I-SSMIS, to December 2024), NSIDC-0803 (AMSR2, from January 2025), NSIDC-0081 (near-real-time SSMIS). Several are separated by spaces." },
+          { "name": "note", "type": "string", "description": "Why a value is empty. Empty otherwise." }
+        ],
+        "primaryKey": ["year", "month", "hemisphere"]
+      }
+    },
+    {
+      "path": "data/daily-extent.csv",
+      "name": "daily-extent",
+      "title": "Daily sea ice extent, by hemisphere",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "date", "type": "date", "description": "Day. Only days NSIDC publishes: every other day until 20 August 1987, then daily; no rows from 3 December 1987 to 12 January 1988 (no satellite data)." },
+          { "name": "hemisphere", "type": "string", "constraints": { "enum": ["north", "south"] }, "description": "north: Northern Hemisphere (Arctic); south: Southern Hemisphere (Antarctic)." },
+          { "name": "extent_mkm2", "type": "number", "description": "Daily sea ice extent, million km², 3 decimals, as published by NSIDC (not smoothed)." },
+          { "name": "missing_mkm2", "type": "number", "description": "NSIDC's Missing column: total area of grid cells, million km², still missing data when extent was calculated, after gap filling (usually 0)." },
+          { "name": "source_product", "type": "string", "description": "NSIDC input product read from NSIDC's Source Data column: NSIDC-0051 (SMMR/SSM/I/SSMIS), NSIDC-0803 (AMSR2), NSIDC-0081 (near-real-time SSMIS). Several are separated by spaces." }
+        ],
+        "primaryKey": ["date", "hemisphere"]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "annual-minimum-chart",
+      "title": "Annual minimum and maximum sea ice extent (5-day mean), Arctic and Antarctic, 1979-2026",
+      "resources": ["annual-extremes"],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          { "fold": ["min_extent_mkm2", "max_extent_mkm2"], "as": ["measure", "extent"] },
+          { "filter": "datum.extent !== null && datum.extent !== ''" },
+          { "calculate": "(datum.hemisphere == 'north' ? 'Arctic' : 'Antarctic') + (datum.measure == 'min_extent_mkm2' ? ' minimum' : ' maximum')", "as": "series" }
+        ],
+        "mark": { "type": "line", "strokeWidth": 1.5, "point": { "size": 12 } },
+        "encoding": {
+          "x": { "field": "year", "type": "quantitative", "axis": { "title": null, "format": "d" } },
+          "y": { "field": "extent", "type": "quantitative", "axis": { "title": "Million square kilometres" } },
+          "color": { "field": "series", "type": "nominal", "title": null, "sort": ["Antarctic maximum", "Arctic maximum", "Arctic minimum", "Antarctic minimum"] },
+          "tooltip": [
+            { "field": "year", "type": "quantitative", "format": "d" },
+            { "field": "series", "type": "nominal" },
+            { "field": "extent", "type": "quantitative", "format": ".3f" }
+          ]
+        }
+      }
+    }
+  ]
+}
