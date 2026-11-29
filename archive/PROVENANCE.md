@@ -42,7 +42,7 @@ Citation requested (dataset page):
 
 > Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K. & Stafford, T. (2025). Sea Ice Index . (G02135, Version 4). [Data Set]. Boulder, Colorado USA. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50.
 
-No restriction on automated download, redistribution or commercial use was found; the only condition is citation. NSIDC names no licence and does not state that the data are public domain (NSIDC is part of the University of Colorado, so this is not simply a US federal work). DataHub therefore labels the data CC BY 4.0, the open licence closest to "use without restrictions, provided that you cite", and says in the README and `datapackage.json` that NSIDC's own terms apply. The derived tables are facts calculated from NSIDC's numbers. The citation is in the README. NSIDC also asks (workbook Documentation sheet) that figures carry the credit "Credit: Sea Ice Index, National Snow and Ice Data Center."
+No restriction on automated download, redistribution or commercial use was found; the only condition is citation. NSIDC names no licence and does not state that the data are public domain (NSIDC is part of the University of Colorado, so this is not simply a US federal work). This package records NSIDC's own unrestricted-use-with-citation terms without assigning a standard licence that NSIDC has not named (the datapackage uses the id CC-BY-4.0 only as the closest allowlisted approximation). The derived tables are facts calculated from NSIDC's numbers. The citation is in the README. NSIDC also asks (workbook Documentation sheet) that figures carry the credit "Credit: Sea Ice Index, National Snow and Ice Data Center."
 
 ## How the CSVs are made
 

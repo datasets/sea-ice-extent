@@ -6,7 +6,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Open with attribution. NSIDC names no licence; its metadata record says: \"These data are freely, openly, and fully available to use without restrictions, provided that you cite the data according to the recommended citation\". DataHub labels this CC BY 4.0, the open licence closest to those terms; NSIDC's own terms apply. Cite: Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K. & Stafford, T. (2025). Sea Ice Index (G02135, Version 4). Boulder, Colorado USA. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50",
+      "title": "NSIDC terms: unrestricted use with dataset citation (closest standard licence: CC BY 4.0). Cite: Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K. & Stafford, T. (2025). Sea Ice Index (G02135, Version 4). Boulder, Colorado USA. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50",
       "path": "https://nsidc.org/about/data-use-and-copyright"
     }
   ],
@@ -32,12 +32,12 @@
         "fields": [
           { "name": "year", "type": "integer", "description": "Calendar year, 1979 to the current year." },
           { "name": "hemisphere", "type": "string", "constraints": { "enum": ["north", "south"] }, "description": "north: Northern Hemisphere (Arctic); south: Southern Hemisphere (Antarctic)." },
-          { "name": "year_complete", "type": "boolean", "description": "true if the daily data cover the whole calendar year. For the current year (false) a minimum or maximum is given only once the data run at least 30 days past the latest date in the year that extreme has fallen on in any complete year; otherwise it is empty." },
-          { "name": "min_extent_mkm2", "type": "number", "description": "Lowest 5-day trailing mean of daily extent in the calendar year, million km², 3 decimals. Each day's extent is averaged with the extents of the four calendar days before it that have data." },
-          { "name": "min_date", "type": "date", "description": "Last day of the 5-day window with the lowest mean (the date NSIDC gives for the minimum)." },
+          { "name": "year_complete", "type": "boolean", "description": "true when 31 December of this year is on or before the last date covered by both daily series; this does not imply gap-free observations. For an incomplete year, extrema are published under this dataset's 30-day historical day-of-year rule described in the README." },
+          { "name": "min_extent_mkm2", "type": "number", "description": "Lowest 5-day trailing mean of daily extent in the calendar year, million km², 3 decimals. For each date present in NSIDC's daily CSV, the available observations from that date and the preceding four calendar days are averaged, and the mean is rounded to three decimals before the minimum is selected." },
+          { "name": "min_date", "type": "date", "description": "Last observed date of the five-calendar-day window attaining the minimum after means are rounded to three decimals; the earliest tied date is retained. Dates can differ from NSIDC's rankings in 1979–1987." },
           { "name": "min_rank", "type": "integer", "description": "Rank of min_extent_mkm2 among all years in this file for the hemisphere, 1 = lowest. Tied values share a rank. Calculated for this dataset; ranks change as years are added. NSIDC treats extents within 0.04 million km² as statistically tied." },
           { "name": "max_extent_mkm2", "type": "number", "description": "Highest 5-day trailing mean of daily extent in the calendar year, million km², 3 decimals." },
-          { "name": "max_date", "type": "date", "description": "Last day of the 5-day window with the highest mean." },
+          { "name": "max_date", "type": "date", "description": "Last observed date of the five-calendar-day window attaining the maximum after means are rounded to three decimals; the earliest tied date is retained. Dates can differ from NSIDC's rankings in 1979–1987." },
           { "name": "max_rank", "type": "integer", "description": "Rank of max_extent_mkm2 among all years in this file for the hemisphere, 1 = lowest. Tied values share a rank. Calculated for this dataset." }
         ],
         "primaryKey": ["year", "hemisphere"]
@@ -55,7 +55,7 @@
           { "name": "month", "type": "integer", "description": "Month, 1-12. November 1978 to the last complete month." },
           { "name": "hemisphere", "type": "string", "constraints": { "enum": ["north", "south"] }, "description": "north: Northern Hemisphere (Arctic); south: Southern Hemisphere (Antarctic)." },
           { "name": "extent_mkm2", "type": "number", "description": "Monthly mean sea ice extent, million km², 2 decimals, as published by NSIDC: the mean of the month's daily extents (area of grid cells with at least 15% ice concentration; in the Arctic the unobserved pole hole counts as ice). Empty where NSIDC publishes -9999." },
-          { "name": "area_mkm2", "type": "number", "description": "Monthly mean sea ice area, million km², 2 decimals, as published by NSIDC: cell area times ice concentration, for cells with at least 15%. Arctic area excludes the pole hole, whose size changed in August 1987 and January 2008, so Arctic area has steps at those dates (see README). Empty where NSIDC publishes -9999." },
+          { "name": "area_mkm2", "type": "number", "description": "Monthly mean sea ice area, million km², 2 decimals, as published by NSIDC: cell area times ice concentration, for cells with at least 15%. Arctic area excludes the pole hole, whose size changed in August 1987, January 2008 and January 2025; these changes affect comparisons across instruments (see README). Empty where NSIDC publishes -9999." },
           { "name": "source_product", "type": "string", "description": "NSIDC input product: NSIDC-0051 (Nimbus-7 SMMR and DMSP SSM/I-SSMIS, to December 2024), NSIDC-0803 (AMSR2, from January 2025), NSIDC-0081 (near-real-time SSMIS). Several are separated by spaces." },
           { "name": "note", "type": "string", "description": "Why a value is empty. Empty otherwise." }
         ],
