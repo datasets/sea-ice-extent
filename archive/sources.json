@@ -1,12 +1,12 @@
 {
-  "retrieved": "2026-11-29",
+  "retrieved": "2026-11-30",
   "files": [
     {
       "name": "N_seaice_extent_daily_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/daily/data/N_seaice_extent_daily_v4.0.csv",
-      "bytes": 1917913,
-      "sha256": "0e05de49c501dda03457fc85da3ac158acf8c59121e1593435536102bc194cbb",
-      "lastModified": "Sat, 28 Nov 2026 11:21:03 GMT"
+      "bytes": 1918428,
+      "sha256": "9e41ea3cba16f323f8a7df93799862b4894e946333a688f14396ea24687216bf",
+      "lastModified": "Mon, 30 Nov 2026 11:21:09 GMT"
     },
     {
       "name": "N_01_extent_v4.0.csv",
@@ -95,9 +95,9 @@
     {
       "name": "S_seaice_extent_daily_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/data/S_seaice_extent_daily_v4.0.csv",
-      "bytes": 1840899,
-      "sha256": "4f9d6a5fb24170c29c84e90ba1580b6321987add6746011b36595b96f5910541",
-      "lastModified": "Sat, 28 Nov 2026 11:21:03 GMT"
+      "bytes": 1841199,
+      "sha256": "82e8fec8b407d5e678f54a8d81edb9a002f479b68432a4abce911b385bf4842e",
+      "lastModified": "Mon, 30 Nov 2026 11:21:09 GMT"
     },
     {
       "name": "S_01_extent_v4.0.csv",
@@ -188,27 +188,27 @@
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/seaice_analysis/Sea_Ice_Index_Min_Max_Rankings_G02135_v4.0.xlsx",
       "bytes": 86153,
       "sha256": "f1bacdc103d531146c7e1373d3c04e53eca2997ae642ddfdf3c0755fdecb8642",
-      "lastModified": "Sat, 28 Nov 2026 11:21:54 GMT"
+      "lastModified": "Mon, 30 Nov 2026 11:21:43 GMT"
     },
     {
       "name": "nsidc-g02135-v4.html",
       "url": "https://nsidc.org/data/g02135/versions/4",
       "bytes": 119901,
-      "sha256": "7e4661c8b69b9cbad1d04eb1f1d3a399a59833d36c3c205a7cbce2f4fd6e3bd2",
+      "sha256": "0dcf27b23dbc7f7d191df4bd71b0fc9016ce0448a085d897d26e37968138d192",
       "lastModified": null
     },
     {
       "name": "nsidc-data-use-and-copyright.html",
       "url": "https://nsidc.org/about/data-use-and-copyright",
       "bytes": 70068,
-      "sha256": "e2e9521a1fe91358b0b42e609a44aaf7658f2e1ce80cb9f4aa9d590e81a29ad8",
+      "sha256": "c3d42b73fae48cd9d17224a03e54d1f1f4d77df494087e22752913533ff7a944",
       "lastModified": null
     },
     {
       "name": "nsidc-g02135-v4-metadata-dif.xml",
       "url": "https://nsidc.org/api/dataset/metadata/v2/oai?verb=GetRecord&metadataPrefix=dif&identifier=G02135.004",
       "bytes": 15811,
-      "sha256": "bf2107940508c78b7d8ccb977bd81ddd26822704f44c26e6b1ac8b9c8df48b79",
+      "sha256": "cce6b853835308b1fa6399676949655b76553f6668259bdf1b42b7f24aca6e66",
       "lastModified": null
     },
     {
