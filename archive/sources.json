@@ -1,214 +1,214 @@
 {
-  "retrieved": "2026-11-30",
+  "retrieved": "2026-12-06",
   "files": [
     {
       "name": "N_seaice_extent_daily_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/daily/data/N_seaice_extent_daily_v4.0.csv",
-      "bytes": 1918428,
-      "sha256": "9e41ea3cba16f323f8a7df93799862b4894e946333a688f14396ea24687216bf",
-      "lastModified": "Mon, 30 Nov 2026 11:21:09 GMT"
+      "bytes": 1920080,
+      "sha256": "6666be5c5151af4bba35273582e43b599f76b8471b94f107851f18cf1eed9462",
+      "lastModified": "Sun, 06 Dec 2026 11:23:59 GMT"
     },
     {
       "name": "N_01_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_01_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "61938dffac6f610d1d9610f70e8fb54fd14dfa93eaeec4047fd6ad13cbe2628f",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_02_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_02_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "cf1df2e3730acdc39831c386fc4c5ae765fc0d661f7466290e9239490422b32e",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_03_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_03_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "01c4fa25d1a4a35aee9558eeecd652564fc91582e35e7b2fcaf8c19ebf56aff7",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_04_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_04_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "31ededc3210d6b30dce1ac5c3bf1009d8ab8faee75d1cdf6a9ff39dcc7fe6e94",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_05_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_05_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "143786739a6f3d5d1a3208fa61f299a4afdff142974dfc973bfd1ee86670dc72",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_06_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_06_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "33f08540d96b62554ebcd8e27030364815be3e0836d03453e9bb078ef4452d0f",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_07_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_07_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "0be2b36d07f5eb3ec2ddb7a8604fcdf508ef718254ae3795c655681b3e567bf4",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_08_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_08_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "099dfed84622912b5dc11d56acfa81193788e0d81a2e751ebeecb16ddb1de504",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_09_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_09_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "3968dfdbe73b8361712da9136cfeff6dbc9a6d87ab3e75daa30cc254615eab1f",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_10_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_10_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "2872d237d9f4e791dbb179fc7caa845126d3e57bdd7471f8f1e4b2a70fbf1498",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_11_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_11_extent_v4.0.csv",
-      "bytes": 2352,
-      "sha256": "2e883fcb0968770e2e6e02147e7004b75d9f937dbea353a78a60cb19aaa626ea",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "bytes": 2400,
+      "sha256": "806becad371786a5be6d7a369c88e7e17ae3a05371b03c4754f8646294eef215",
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "N_12_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/N_12_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "4bda9d85fd7212bb847dea3a19a5e6a28aa65bb6e38db6a586a88251049ffc94",
-      "lastModified": "Mon, 02 Nov 2026 14:40:56 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_seaice_extent_daily_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/data/S_seaice_extent_daily_v4.0.csv",
-      "bytes": 1841199,
-      "sha256": "82e8fec8b407d5e678f54a8d81edb9a002f479b68432a4abce911b385bf4842e",
-      "lastModified": "Mon, 30 Nov 2026 11:21:09 GMT"
+      "bytes": 1842099,
+      "sha256": "844fbdc9641dcd6e246716fc7c95cf8c7025ace5cdd06fcad8a55789add9c326",
+      "lastModified": "Sun, 06 Dec 2026 11:23:59 GMT"
     },
     {
       "name": "S_01_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_01_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "ab782f15f3fb878f5c668e29095f200790ca5fa73805508b4ee78a273e3a0a86",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_02_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_02_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "ee9717d02fbc7f5ad66fb6982d3a5cb746c02a011311f2419f1483384ce9f8b3",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_03_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_03_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "569eb0d2eeb49ffb195d623476998aab9d5b0d3f4b9657a34bef7a818556c92f",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_04_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_04_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "0970d41942ff99a4bc15cfba95d7e4ed944db774e9fd79ecbc0af4e7a98d2139",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_05_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_05_extent_v4.0.csv",
       "bytes": 2361,
       "sha256": "65bee706e7aabae72e1fc9c8bc37ad21009d1415ff7a49002dab469e2c9b3555",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_06_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_06_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "ccbe22a3b01f37d48405a6f7898fc63fde30e740f45d29d775f526b5ce875b1e",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_07_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_07_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "eabbacf263faf23a01b8db13252a798485a8a5ef4294a6fbdae5aa0c9af9b527",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_08_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_08_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "64c76142efc35e76f8e593d90e958621cee9ca0a104d3b337494deb3dbcdc2e8",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_09_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_09_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "32e94df4721daf475d675490ce81d49d5e99f47e43cad2660c064ab56ba4f01a",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_10_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_10_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "d2c7a305bcc4db50e8cd1d837bbcaa9393fd1012054ea322460464520089808d",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_11_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_11_extent_v4.0.csv",
-      "bytes": 2352,
-      "sha256": "1ad02149c0e754021fb136324550bcb171390805e34ea0501b8136874f1f4e5a",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "bytes": 2400,
+      "sha256": "687cd557cc0a14d42a9737e63b78985aa1f19df28e75e0186b0b5e2def7fd3f3",
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "S_12_extent_v4.0.csv",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/monthly/data/S_12_extent_v4.0.csv",
       "bytes": 2352,
       "sha256": "dafcb0df80ac1fb828ae66bb40f28b10539ace084b0a9fb2e19cef145abe1dc2",
-      "lastModified": "Mon, 02 Nov 2026 14:40:57 GMT"
+      "lastModified": "Wed, 02 Dec 2026 15:03:30 GMT"
     },
     {
       "name": "Sea_Ice_Index_Min_Max_Rankings_G02135_v4.0.xlsx",
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/seaice_analysis/Sea_Ice_Index_Min_Max_Rankings_G02135_v4.0.xlsx",
-      "bytes": 86153,
-      "sha256": "f1bacdc103d531146c7e1373d3c04e53eca2997ae642ddfdf3c0755fdecb8642",
-      "lastModified": "Mon, 30 Nov 2026 11:21:43 GMT"
+      "bytes": 86382,
+      "sha256": "32b0f11f1c6715a7b642a82eddc5ae4f94d91bc811d1303a296d7214e0e60c2e",
+      "lastModified": "Sun, 06 Dec 2026 11:24:33 GMT"
     },
     {
       "name": "nsidc-g02135-v4.html",
       "url": "https://nsidc.org/data/g02135/versions/4",
-      "bytes": 119901,
-      "sha256": "0dcf27b23dbc7f7d191df4bd71b0fc9016ce0448a085d897d26e37968138d192",
+      "bytes": 125180,
+      "sha256": "e9a46c1faf5f0d3c4f854a08508899dde638f6646b9e40b42c02659135bc78e6",
       "lastModified": null
     },
     {
       "name": "nsidc-data-use-and-copyright.html",
       "url": "https://nsidc.org/about/data-use-and-copyright",
       "bytes": 70068,
-      "sha256": "c3d42b73fae48cd9d17224a03e54d1f1f4d77df494087e22752913533ff7a944",
+      "sha256": "d5ac9ca3bcee188818bf4966d0deb5b28043210e85943d714a5f81fe63811e2e",
       "lastModified": null
     },
     {
       "name": "nsidc-g02135-v4-metadata-dif.xml",
       "url": "https://nsidc.org/api/dataset/metadata/v2/oai?verb=GetRecord&metadataPrefix=dif&identifier=G02135.004",
       "bytes": 15811,
-      "sha256": "cce6b853835308b1fa6399676949655b76553f6668259bdf1b42b7f24aca6e66",
+      "sha256": "48e064aefd2b279443af9aebf708fbc897be6754e6b8d3284fa8cad2c125a06f",
       "lastModified": null
     },
     {
