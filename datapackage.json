@@ -1,7 +1,7 @@
 {
   "name": "sea-ice-extent",
-  "title": "Arctic and Antarctic Sea Ice Extent, Daily, Monthly and Annual Minimum and Maximum (NSIDC Sea Ice Index), 1978-2026",
-  "description": "Sea ice extent for the Northern Hemisphere (Arctic) and Southern Hemisphere (Antarctic) from the NSIDC Sea Ice Index, Version 4 (G02135): daily extent from 26 October 1978, monthly mean extent and area from November 1978, and each year's minimum and maximum of the 5-day trailing mean of daily extent, with dates and ranks, from 1979. Extent is the total area of ocean with at least 15% ice concentration, in million square kilometres, from passive microwave satellites (SMMR, SSM/I, SSMIS to 2024; AMSR2 from 1 January 2025). Source: National Snow and Ice Data Center (NSIDC), distributed for NOAA. Updated weekly.",
+  "title": "Arctic and Antarctic Sea Ice Extent (NSIDC)",
+  "description": "Daily and monthly Arctic and Antarctic sea ice extent since 1978, plus annual extrema of the five-day mean from 1979. NSIDC Sea Ice Index Version 4, in million square kilometres. Extent counts ocean with at least 15% ice concentration. Updated weekly.",
   "status": "monitored",
   "licenses": [
     {

@@ -1,3 +1,7 @@
+Daily and monthly Arctic and Antarctic sea ice extent since 1978, plus annual extrema of the five-day mean from 1979. NSIDC Sea Ice Index Version 4, in million square kilometres. Extent counts ocean with at least 15% ice concentration. Updated weekly.
+
+## Coverage and sources
+
 How much of the Arctic and Antarctic oceans is covered by sea ice, day by day since 26 October 1978, from the National Snow and Ice Data Center's Sea Ice Index (NSIDC, Version 4). Three tables: daily extent, monthly mean extent and area, and each year's minimum and maximum extent with its date, for the Northern Hemisphere (Arctic) and Southern Hemisphere (Antarctic). Extent is the area of ocean with at least 15% ice cover, in million square kilometres (million km²), measured by satellite passive microwave sensors.
 
 ## What stands out
