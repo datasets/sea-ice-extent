@@ -222,6 +222,18 @@
         },
         "marks": [
           {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "min_extent_mkm2": 7.0
+              }
+            ],
+            "y": "min_extent_mkm2",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
             "type": "areaY",
             "x": "year",
             "y": "min_extent_mkm2",
@@ -268,22 +280,6 @@
             "type": "text",
             "staticData": [
               {
-                "year": 1979,
-                "min_extent_mkm2": 6.935,
-                "label": "1979: 6.9"
-              }
-            ],
-            "x": "year",
-            "y": "min_extent_mkm2",
-            "text": "label",
-            "fontSize": 11,
-            "textAnchor": "start",
-            "dy": -10
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
                 "year": 2026,
                 "min_extent_mkm2": 4.598,
                 "label": "2026: 4.6"
@@ -295,6 +291,23 @@
             "fontSize": 11,
             "textAnchor": "end",
             "dy": -10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1998,
+                "min_extent_mkm2": 7.0,
+                "label": "1979–88 average: 7.0"
+              }
+            ],
+            "x": "year",
+            "y": "min_extent_mkm2",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 6,
+            "dy": -8
           }
         ]
       }
