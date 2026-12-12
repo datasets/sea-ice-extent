@@ -1,4 +1,4 @@
-Daily and monthly Arctic and Antarctic sea ice extent since 1978, plus annual extrema of the five-day mean from 1979. NSIDC Sea Ice Index Version 4, in million square kilometres. Extent counts ocean with at least 15% ice concentration. Updated weekly.
+Arctic sea ice at its late-summer low now covers about 4.5 million square kilometres, more than a third less than in the 1980s; the record low came in 2012. Daily, monthly and yearly sea ice extent for the Arctic and Antarctic since 1978, from the US National Snow and Ice Data Center, updated weekly.
 
 ## Coverage and sources
 
