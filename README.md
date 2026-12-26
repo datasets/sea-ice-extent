@@ -10,6 +10,10 @@ The 2026 Arctic minimum was 4.598 million km² (5-day mean) on 12 September. NSI
 
 The 2026 Arctic winter maximum was 14.286 million km² (5-day mean) on 15 March. NSIDC ranks it statistically tied with 2025 for the lowest maximum in 1979–2026; numerically it is 0.021 below 2025's 14.307. By numerical order, the four lowest Antarctic summer minimums in 1979–2026 were 2023 (1.854), 2022 (1.976), 2025 (1.998) and 2024 (2.029).
 
+## Stories from this data
+
+- [The 20 lowest Arctic sea ice minimums all came after 2006, and 2026 was another of them](https://datahub.io/blog/arctic-sea-ice): Arctic sea ice shrank to 4.60 million km² on 12 September 2026, tied for 10th lowest in 48 years of satellite records, according to NSIDC. All 20 of the lowest minimums came in 2007–2026.
+
 ## Data
 
 `data/annual-extremes.csv`: one row per year and hemisphere, 1979 to the current year (96 rows to 2026).
