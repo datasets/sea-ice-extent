@@ -18,11 +18,11 @@ The 2026 Arctic winter maximum was 14.286 million km² (5-day mean) on 15 March.
 - `min_extent_mkm2`, `min_date`, `min_rank`: the year's lowest 5-day trailing mean of daily extent, the last observed date of that 5-day window (the earliest date if rounded means tie), and its rank among all years (1 = lowest; tied values share a rank).
 - `max_extent_mkm2`, `max_date`, `max_rank`: the same for the highest 5-day mean (1 = lowest maximum).
 
-`data/monthly.csv`: one row per month and hemisphere, November 1978 to the last complete month (1,152 rows to October 2026).
+`data/monthly.csv`: one row per month and hemisphere, November 1978 to the last complete month (more than 1,150 rows).
 
 - `year`, `month`, `hemisphere`; `extent_mkm2` and `area_mkm2`: NSIDC's monthly mean extent and area (2 decimals); `source_product`: NSIDC's input product; `note`: why a value is empty.
 
-`data/daily-extent.csv`: one row per day and hemisphere that NSIDC publishes (31,828 rows to 27 November 2026).
+`data/daily-extent.csv`: one row per day and hemisphere that NSIDC publishes (about 32,000 rows).
 
 - `date`, `hemisphere`, `extent_mkm2` (3 decimals, unsmoothed), `missing_mkm2` (NSIDC's Missing column: area of grid cells still without data after gap filling, almost always 0), `source_product`.
 
@@ -48,4 +48,4 @@ Licence: NSIDC's own terms apply. The data are freely available for use without 
 
 Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K. & Stafford, T. (2025). Sea Ice Index (G02135, Version 4). [Data Set]. Boulder, Colorado USA. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50.
 
-This dataset is updated weekly: a scheduled job fetches NSIDC's files (NSIDC adds a day every day), rebuilds the CSVs with `scripts/build.mjs` and checks the annual extremes against NSIDC's own table. Data in this version run to 27 November 2026, retrieved 29 November 2026.
+This dataset is updated weekly: a scheduled job fetches NSIDC's files (NSIDC adds a day every day), rebuilds the CSVs with `scripts/build.mjs` and checks the annual extremes against NSIDC's own table. The files therefore grow every week and usually run to within a few days of today; the figures quoted above were checked on 26 December 2026.
